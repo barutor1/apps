@@ -12,12 +12,14 @@ Worth knowing before installing:
 - BTDigg (Torrent Search Engines): carries AlternativeTo's Legal Warning label. So do 1337X (2nd in the same category) and Webtor (3rd for Torrent Streaming Services).
 - BlueStacks (2nd for Android Emulators), FileZilla (2nd for FTP Clients) and CrystalDiskInfo (3rd for Hard Disk Diagnostic Tools): labelled Bundleware on AlternativeTo.
 - Nyaa Pantsu (3rd for Torrent Trackers): labelled Discontinued. That ranking has only four entries, and two of them are discontinued.
-- WinRa1n (iOS Jailbreaking Apps): no official download page was found, only third-party mirrors, and it works only on older devices (iPhone 6 to iPhone X).
-- Coronavirus COVID-19 Global Cases (COVID-19 Tools): the Johns Hopkins dashboard stopped updating in March 2023.
+- WinRa1n (iOS Jailbreaking Apps): no confirmed official download page was found (winra1n.net calls itself official), and it works only on older devices (iPhone 6 to iPhone X).
+- uBlock Origin (Ad Blockers and Privacy Protection Apps): removed from the Chrome Web Store on 31 August 2026. Brave offers it at brave://settings/extensions/v2, and Firefox still supports it.
+- COVID-19 Tools: the first choice, the Johns Hopkins dashboard, stopped updating in March 2023. Corona Tracker (2nd) used its data and stopped with it, and CoronaBar (3rd) no longer works because its data service closed.
 - OpenSubtitles.org (Subtitle Downloaders): the service is moving to opensubtitles.com, and the old site's interface for other apps was shut down in January 2026.
 - Yik Yak (Nearby Chats): on iPhone and Android, but aimed mainly at US college campuses.
 - DragonBox Algebra (2nd for Math Games): now sold as Kahoot! Algebra by DragonBox, behind a Kahoot!+ subscription.
 - Embarcadero Dev-C++ (C++ Development Tools): its last release is from January 2021.
+- 13 Feet Ladder (Paywall Removers): runs on your own computer or server, with Docker or Python.
 - Claude Code (AI Coding Assistant Apps): made by Anthropic, which also makes the assistant that wrote this list.
 
 ## AI Tools & Services
@@ -666,7 +668,7 @@ Cryptocurrency News
 
 **CoinDesk**  
 CoinSpectator  
-CoinJoy
+Coinlib
 
 Because it is a dedicated crypto newsroom publishing original reporting, analysis and market coverage, instead of only aggregating headlines or listing prices.
 
@@ -746,7 +748,7 @@ B2B Apps and Services
 
 **Alibaba.com**  
 Lusha  
-KoRo Source
+Vroozi
 
 Because it is business-to-business trade itself, connecting buyers with manufacturers and wholesalers worldwide with protected payments, instead of a single-purpose lead, hiring or scheduling tool.
 
@@ -1246,7 +1248,7 @@ C++ Development Tools
 
 **Embarcadero Dev-C++**  
 PVS-Studio  
-CppCode
+CppDepend
 
 Because it is a full IDE made for C and C++, with editor, compiler, debugger and project management ready out of the box, instead of only analyzing or debugging existing code.
 
@@ -1515,8 +1517,8 @@ Because it is an easy, general-purpose language that handles automation, web, da
 SCRUM Tools
 
 **Scrumwise**  
-VivifyScrum  
-icescrum
+icescrum  
+Axosoft
 
 Because it is built purely around Scrum, with product backlogs, sprints, live task boards, estimates and burndown charts, instead of being a general project or enterprise lifecycle suite.
 
@@ -3175,8 +3177,8 @@ Because it opens Apache, IIS and nginx access logs directly, lets you filter and
 Website Downloaders
 
 **HTTrack**  
-Offline Explorer  
-WebCopy
+WebCopy  
+SiteSucker
 
 Because it copies a whole website to your disk with its pages, images and working links so you can browse it offline, instead of just fetching single files or saving one page at a time.
 
@@ -3335,8 +3337,8 @@ Because it gathers the RSS feeds of all your chosen sites into one clean magazin
 News Sharing Tools
 
 **Reddit**  
-Digg  
-Tildes
+Tildes  
+Headcycle
 
 Because it lets anyone post news links into topic communities where users vote and comment so the best stories rise, instead of being a personal feed reader with a share button.
 
@@ -3784,11 +3786,11 @@ Because it gives a free mailbox in the browser with the best spam filtering, fas
 
 Whiteboards
 
-**Miro**  
-Excalidraw  
-Microsoft Whiteboard
+**Excalidraw**  
+tldraw  
+Miro
 
-Because it gives an endless shared canvas with sticky notes, pens, shapes, templates, voting and live cursors for whole teams instead of a simple sketch pad or a note app with a drawing mode.
+Because it is purely a whiteboard that opens straight onto an endless canvas to draw on alone or live with others, instead of a wider workspace with a board as one of many features like Miro.
 
 ---
 
@@ -4870,11 +4872,11 @@ Because it turns time, attendance and app activity into productivity trends, wor
 
 Interactive Whiteboards
 
-**Miro**  
-Excalidraw  
-OpenBoard Whiteboard
+**Excalidraw**  
+OpenBoard Whiteboard  
+Miro
 
-Because it gives a group an endless shared board with sticky notes, drawing, shapes, templates, voting and live cursors for working together in real time instead of only sketching simple hand drawn diagrams like Excalidraw.
+Because it is purely a whiteboard, an endless canvas to draw on alone or live with others, instead of a classroom teaching tool like OpenBoard or a wider workspace like Miro.
 
 ---
 
@@ -5141,8 +5143,8 @@ Because it monitors all network activity and blocks unwanted connections with pe
 Internet Filters
 
 **NextDNS**  
-Cisco Umbrella  
-CleanBrowsing
+CleanBrowsing  
+BrowseControl
 
 Because it filters the internet at the DNS level, blocking ads, trackers and adult content and giving kids a supervised connection on every device, instead of only limiting distracting sites during focus sessions.
 
@@ -5460,8 +5462,8 @@ Because it is the largest place for posting short public updates in real time wi
 Nearby Chats
 
 **Yik Yak**  
-ZINGR - People nearby app  
-Moco
+Moco  
+Frim
 
 Because it shows a live anonymous feed of posts and replies from people within a few miles of you, instead of being a dating app or a general chat community that only filters by location.
 
@@ -5630,8 +5632,8 @@ Because it logs meals fast from a huge searchable and barcode food database and 
 COVID-19 Tools
 
 **Coronavirus COVID-19 Global Cases**  
-COVID-19 Tracker  
-Corona Tracker
+Corona Tracker  
+CoronaBar
 
 Because it is the Johns Hopkins map that charts reported COVID-19 cases and deaths for every country and region from one trusted dataset instead of a small copy of that data or a voice test experiment.
 
@@ -5960,8 +5962,8 @@ Because it rents cars and vans by the day or week from thousands of airport and 
 COVID-19 Tools
 
 **Coronavirus COVID-19 Global Cases**  
-COVID-19 Tracker  
-Corona Tracker
+Corona Tracker  
+CoronaBar
 
 Because it is the Johns Hopkins map that charts reported COVID-19 cases and deaths for every country and region from one trusted dataset instead of a small copy of that data or a voice test experiment.
 
@@ -6419,11 +6421,11 @@ Because it opens pages fast on Android and iPhone, syncs tabs, passwords and his
 
 Paywall Removers
 
-**PaywallBuster**  
+**13 Feet Ladder**  
 Ladder  
-13 Feet Ladder
+Marreta
 
-Because it takes an article link you paste and opens it through several free archive and reader services right in the browser, with nothing to install, instead of needing you to host your own proxy with Docker.
+Because it opens the article you paste on its own and falls back to web archives when that fails, instead of depending on rules written for each site like Ladder.
 
 ---
 
